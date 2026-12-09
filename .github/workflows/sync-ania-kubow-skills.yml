@@ -1,0 +1,47 @@
+name: Sync Ania Kubów Shorts Skills
+
+on:
+  schedule:
+    # Runs every Sunday at 20:00 UTC (~12:00 PM PST / 1:00 PM PDT)
+    - cron: "0 20 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync-skills:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Sync Google Sheet into skills/ania-kubow-shorts
+        env:
+          SHEET_CSV_URL: ${{ secrets.ANIA_KUBOW_SHEET_CSV_URL }}
+        run: |
+          if [ -n "$SHEET_CSV_URL" ]; then
+            python3 scripts/sync_sheet_to_skills.py --url "$SHEET_CSV_URL" --save-csv data/ania-kubow-shorts.csv
+          else
+            python3 scripts/sync_sheet_to_skills.py --csv data/ania-kubow-shorts.csv
+          fi
+
+      - name: Open Pull Request if skills changed
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "chore(skills): weekly sync of ania-kubow-shorts library"
+          title: "Weekly Sync: Ania Kubów Shorts Skills"
+          body: |
+            Automated weekly sync from the **Code with Ania Kubów — YouTube Shorts Skills Library** Google Sheet.
+
+            - Regenerated `skills/ania-kubow-shorts/SKILL.md` routing counts
+            - Updated category tables in `skills/ania-kubow-shorts/references/*.md`
+            - Updated local snapshot `data/ania-kubow-shorts.csv` (when `ANIA_KUBOW_SHEET_CSV_URL` secret is configured)
+          branch: chore/sync-ania-kubow-shorts
+          delete-branch: true
