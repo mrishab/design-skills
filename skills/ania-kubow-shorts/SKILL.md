@@ -9,8 +9,8 @@ description: >
 
 # Code with Ania Kubów — Frontend & Design Shorts Skill
 
-> **Library Snapshot:** **318** actionable patterns curated from **439** cataloged Shorts (121 non-actionable/unavailable Shorts excluded).
-> **Latest Batch:** `2026-12-06` · **Master Sheet:** [Code with Ania Kubów — YouTube Shorts Skills Library](https://docs.google.com/spreadsheets/d/19Ze0yKYnEidDa2MRuI_9DY4GaDDnCKZvve6muJogP4w/edit)
+> **Library Snapshot:** **322** actionable patterns curated from **443** cataloged Shorts (121 non-actionable/unavailable Shorts excluded).
+> **Latest Batch:** `2026-12-15` · **Master Sheet:** [Code with Ania Kubów — YouTube Shorts Skills Library](https://docs.google.com/spreadsheets/d/19Ze0yKYnEidDa2MRuI_9DY4GaDDnCKZvve6muJogP4w/edit)
 
 ## Progressive Disclosure Workflow
 
@@ -25,9 +25,9 @@ Do **not** load all reference files at once. Follow this two-tier lookup:
 | Category | Reference File | Patterns | Typical Triggers |
 | :--- | :--- | :---: | :--- |
 | CSS UI Component | `references/css-ui-components.md` | 20 | Building interactive UI controls, color pickers, modals, accordions, tooltips, toggles, popovers, and zero-JS widgets |
-| CSS Animation & Effects | `references/css-animations-effects.md` | 46 | Creating scroll-driven animations, animated gradient borders, hover/reveal effects, transitions, and motion polish |
+| CSS Animation & Effects | `references/css-animations-effects.md` | 49 | Creating scroll-driven animations, animated gradient borders, hover/reveal effects, transitions, and motion polish |
 | CSS Layout & Responsive | `references/css-layout-responsive.md` | 18 | Designing responsive grids, masonry layouts, anchor positioning, container queries, subgrid, and alignment patterns |
-| CSS Styling & Utilities | `references/css-styling-utilities.md` | 27 | Applying modern CSS functions, theming (`light-dark()`), color contrast, typography, custom properties, and utility tricks |
+| CSS Styling & Utilities | `references/css-styling-utilities.md` | 28 | Applying modern CSS functions, theming (`light-dark()`), color contrast, typography, custom properties, and utility tricks |
 | HTML & Media | `references/html-media.md` | 27 | Using semantic HTML elements, native `<dialog>`/`<details>`, forms, SVG/canvas tricks, and accessible media patterns |
 | JavaScript & Web APIs | `references/javascript-web-apis.md` | 30 | Implementing browser APIs, DOM/observer helpers, modern JS utilities, state helpers, and interactive client behavior |
 | APIs & Integrations | `references/apis-integrations.md` | 31 | Connecting external APIs, databases, auth, webhooks, payments, and backend/full-stack service integrations |

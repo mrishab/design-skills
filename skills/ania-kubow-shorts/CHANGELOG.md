@@ -2,6 +2,21 @@
 
 All notable additions and sync updates to the **Code with Ania Kubów — Frontend & Design Shorts Skill** are documented here in reverse chronological order.
 
+## [2026-12-15] — Sync Update (`#440`–`#443`) & Standalone Skills Extraction
+
+Synced **4** new actionable Shorts (`#440`–`#443`) from the live Google Sheet (bringing totals to **443** cataloged / **322** actionable):
+
+| # | Title | Category | Code & Style Keywords | Source |
+| :---: | :--- | :--- | :--- | :--- |
+| 440 | This 3D Product Spin? (CSS Tutorial) | CSS Animation & Effects | `steps()`, scroll-driven animation, horizontal sprite strip, `overflow: hidden` | [Watch Short](https://www.youtube.com/shorts/fnVmxvD5ul0) |
+| 441 | Must do this with Glass Sliders! (CSS Tutorial) | CSS Styling & Utilities | `:root` CSS custom property (`0`–`1`), `calc()`, `backdrop-filter: blur()`, white tint alpha, `<input type="range">` | [Watch Short](https://www.youtube.com/shorts/0XnsUTG2IT4) |
+| 442 | New Confetti Buttons! (CSS Tutorial) | CSS Animation & Effects | CSS `random()`, `:checked`, `translate`, `rotate`, zero-JS confetti burst | [Watch Short](https://www.youtube.com/shorts/4gzPdLP3GLI) |
+| 443 | Video Text? (CSS Tutorial) | CSS Animation & Effects | `mix-blend-mode: multiply`, `transform: scale()`, `transform-origin`, scroll-driven animation | [Watch Short](https://www.youtube.com/shorts/QYcBFpxk_Bg) |
+
+- **Updated references:** `references/css-animations-effects.md` (+3, now 49), `references/css-styling-utilities.md` (+1, now 28).
+- **Extracted standalone recipe skills:** `skills/scroll-driven-css/`, `skills/modern-css-surfaces/`, and `skills/zero-js-micro-interactions/`.
+- **Skipped / failed:** 0.
+
 ## [2026-12-09] — Repository Initialization (`design-skills`)
 
 - Migrated the curated skill library into the reusable `design-skills` Git repository structure (`skills/ania-kubow-shorts/`).

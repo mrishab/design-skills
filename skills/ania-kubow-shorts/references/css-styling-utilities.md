@@ -1,7 +1,7 @@
 # CSS Styling & Utilities
 
 > **Use this reference when:** Applying modern CSS functions, theming (`light-dark()`), color contrast, typography, custom properties, and utility tricks.
-> **Actionable patterns:** 27 (from [Code with Ania Kubów — YouTube Shorts Skills Library](https://docs.google.com/spreadsheets/d/19Ze0yKYnEidDa2MRuI_9DY4GaDDnCKZvve6muJogP4w/edit))
+> **Actionable patterns:** 28 (from [Code with Ania Kubów — YouTube Shorts Skills Library](https://docs.google.com/spreadsheets/d/19Ze0yKYnEidDa2MRuI_9DY4GaDDnCKZvve6muJogP4w/edit))
 
 | # | Keywords | Trigger (When & Where) | Implementation (How) | Source |
 | :---: | :--- | :--- | :--- | :--- |
@@ -32,3 +32,4 @@
 | 267 | :root, color-scheme, light-dark() | defining OS-synced light and dark mode colors in 2 CSS lines | Configure :root (color-scheme) and use light-dark(lightColor, darkColor) on elements like body, passing the light-mode color first and dark-mode color second. | [2 lines of CSS to create Light and dark mode](https://www.youtube.com/shorts/zYYDvP-hsSU) |
 | 345 | Figma design-to-code export (React, Next.js, Vue, HTML/CSS) | exporting styled Figma layouts directly into frontend framework code | Design and style your layout using Figma's tools, then export it into your target framework (React, React Native, HTML/CSS, Gatsby, Next.js, Vue, etc.). | [The biggest CSS time hack!?!](https://www.youtube.com/shorts/S44uANxX5K4) |
 | 394 | CSS colors, linear-gradient, 3D shading | sharpening CSS color and linear-gradient skills via a visual project | Follow along in the full tutorial (or via codewithania.com / freeCodeCamp) to practice CSS colors, linear gradients, and 3D shading effects. | [3D markers made with CSS!](https://www.youtube.com/shorts/cDh5a6PyjBA) |
+| 441 | CSS custom properties (:root, var()), calc(), backdrop-filter: blur(), white tint alpha, <input type="range"> | building synchronized frosted-glass blur and tint sliders across buttons, bars, and panels | Define one :root CSS custom property ranging from 0 to 1; have every glass component calculate both its blur and white background tint alpha from that variable (never hardcoding per-element blur), then connect an <input type="range"> with one line of JavaScript to update the root variable live. | [Must do this with Glass Sliders! (CSS Tutorial)](https://www.youtube.com/shorts/0XnsUTG2IT4) |
