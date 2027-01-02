@@ -33,7 +33,7 @@ jobs:
           fi
 
       - name: Open Pull Request if skills changed
-        uses: peter-evans/create-pull-request@v7
+        uses: peter-evans/create-pull-request@v8
         with:
           commit-message: "chore(skills): weekly sync of ania-kubow-shorts library"
           title: "Weekly Sync: Ania Kubów Shorts Skills"
